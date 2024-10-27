@@ -14,9 +14,9 @@ class Category(CoreModel):
         'Идентификатор',
         max_length=64,
         unique=True,
-        help_text='Идентификатор страницы для URL; ' \
+        help_text='Идентификатор страницы для URL; '
                   'разрешены символы латиницы, цифры, дефис и подчёркивание.'
-)
+    )
 
     class Meta:
         verbose_name = 'категория'
@@ -48,7 +48,7 @@ class Post(CoreModel):
     pub_date = models.DateTimeField(
         'Дата и время публикации',
         blank=False,
-        help_text='Если установить дату и время в будущем — ' \
+        help_text='Если установить дату и время в будущем — '
                   'можно делать отложенные публикации.'
     )
     author = models.ForeignKey(
