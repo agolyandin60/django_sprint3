@@ -28,7 +28,7 @@ def category_posts(request, category_slug):
     template = 'blog/category.html'
     category_post = get_object_or_404(
         Category.objects.filter(is_published=True), slug=category_slug
-        )
+    )
     post_list = Post.objects.filter(category__slug=category_slug,
                                     pub_date__lt=timezone.now(),
                                     is_published=True,

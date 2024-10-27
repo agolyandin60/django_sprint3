@@ -14,7 +14,7 @@ class CategoryAdmin(admin.ModelAdmin):
     list_editable = (
         'is_published',
     )
-    search_fields = ('title',) 
+    search_fields = ('title',)
     list_filter = ('is_published',)
     list_display_links = ('title',)
 
