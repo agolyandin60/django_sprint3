@@ -60,7 +60,7 @@ class Post(CoreModel):
     author = models.ForeignKey(
         User,
         on_delete=models.CASCADE,
-        related_name='post',
+        related_name='posts',
         verbose_name='Автор публикации'
     )
     location = models.ForeignKey(
@@ -68,7 +68,7 @@ class Post(CoreModel):
         on_delete=models.SET_NULL,
         blank=False,
         null=True,
-        related_name='post',
+        related_name='posts',
         verbose_name='Местоположение'
     )
     category = models.ForeignKey(
@@ -76,7 +76,7 @@ class Post(CoreModel):
         on_delete=models.SET_NULL,
         blank=False,
         null=True,
-        related_name='post',
+        related_name='posts',
         verbose_name='Категория'
     )
 
