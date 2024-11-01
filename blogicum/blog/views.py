@@ -7,6 +7,10 @@ MAX_POSTS = 5
 
 
 def published_posts_selection():
+    """Blog posts QuerySet.
+
+    Used in other view functions with additional filter.
+    """
     return Post.objects.select_related(
         'author', 'location', 'category').filter(
         pub_date__lt=timezone.now(),
